@@ -1,0 +1,2 @@
+# Kodire-store
+سنتر خضير
